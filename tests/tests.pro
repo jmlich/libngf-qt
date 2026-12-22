@@ -2,8 +2,8 @@ include(tests_common.pri)
 
 TEMPLATE = subdirs
 SUBDIRS = \
-        ut_client.pro \
-        ut_declarativengfevent.pro \
+        ut_client \
+        ut_declarativengfevent \
 
 configure($${PWD}/tests.xml.in)
 tests_xml.path = $${INSTALL_TESTDIR}

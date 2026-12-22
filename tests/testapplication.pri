@@ -8,11 +8,11 @@ TARGET = $${pro_file_basename}
 
 QT += dbus testlib
 
-HEADERS = testbase.h
+HEADERS = $${PWD}/testbase.h
 SOURCES = $${pro_file_basename}.cpp
 
-INCLUDEPATH += ../src/include
-LIBS += -L../src -lngf-qt$${QT_MAJOR_VERSION}
+INCLUDEPATH += $${PWD} $${PWD}/../src/include
+LIBS += -L../../src -lngf-qt$${QT_MAJOR_VERSION}
 
 target.path = $${INSTALL_TESTDIR}
 INSTALLS += target
